@@ -1,0 +1,9 @@
+Command            Description                     Example 
+chmod              Change file permissions         chmod 755 script.sh
+chown              Change file ownership           sudo chown rahul file.txt
+chgrp              Change group ownership          sudo chgrp devops file.txt` |
+umask              Set default permission mask     umask 022
+ls -l              Display file permissions        ls -l
+stat               Display file details            stat file.txt
+setfacl            Set ACL permissions             setfacl -m u:rahul:rwx file.txt
+getfacl            View ACL permissions            getfacl file.txt` |
