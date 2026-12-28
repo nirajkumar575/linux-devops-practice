@@ -1,0 +1,28 @@
+Command                    Description                                Example
+
+echo                       Print output                               echo "Hello Linux"` |
+read                       Accept user input                          read username` |
+if                         Execute conditional logic                  if [ -f file.txt ]` |
+case                       Handle multiple choices                    case "$choice" in` |
+for                        Execute a loop                             for i in 1 2 3
+while                      Execute loop while condition is true       while true` |
+function                   Define reusable functions                  function create_user()` |
+exit                       Exit the script                            exit 0
+return                     Return from a function                     return 1
+source                     Load another script                        source config.sh
+test                       Evaluate conditions                        test -f file.txt
+sleep                      Pause execution                            sleep 5
+
+
+
+                              Practical Bash Script
+
+                              #!/bin/bash
+                              echo "Linux User Management"
+                              read -p "Enter username: " username
+                              if id "$username" &>/dev/null; then
+                                    echo "User already exists"
+                              else
+                                  sudo useradd -m "$username"
+                                  echo "User created successfully"
+                              fi
