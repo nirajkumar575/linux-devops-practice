@@ -1,0 +1,23 @@
+Command                     Description                                Example
+
+tee                         Write output to a file and terminal        echo "Hello" | tee log.txt
+logger                      Write messages to system logs              logger "User created"
+date                        Display date and time                      date
+touch                       Create a log file                          touch app.log
+tail                        Display last lines of a file               tail -n 10 app.log
+head                        Display first lines of a file              head -n 10 app.log
+grep                        Search text in files                       grep "ERROR" app.log
+trap                        Handle signals and script exit             trap cleanup EXIT
+set -e                      Exit when a command fails                  set -e
+set -u                      Treat unset variables as errors            set -u
+set -o pipefail             Detect pipeline failures                   set -o pipefail
+
+
+
+
+Strict Error Handling
+
+#!/bin/bash
+set -Eeuo pipefail
+LOG_FILE="/var/log/user-management.log"
+echo "User management script started"
