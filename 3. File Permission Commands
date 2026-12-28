@@ -1,9 +1,24 @@
 Command            Description                     Example 
 chmod              Change file permissions         chmod 755 script.sh
 chown              Change file ownership           sudo chown rahul file.txt
-chgrp              Change group ownership          sudo chgrp devops file.txt` |
+chgrp              Change group ownership          sudo chgrp devops file.txt
 umask              Set default permission mask     umask 022
 ls -l              Display file permissions        ls -l
 stat               Display file details            stat file.txt
 setfacl            Set ACL permissions             setfacl -m u:rahul:rwx file.txt
-getfacl            View ACL permissions            getfacl file.txt` |
+getfacl            View ACL permissions            getfacl file.txt
+
+
+
+                          Understanding Permission Values
+
+                          Value  Permission 
+                           0     No Permission 
+                           1     Execute
+                           2     Write
+                           3     Write + Execute
+                           4     Read
+                           5     Read + Execute
+                           6     Read + Write
+                           7     Read + Write + Execute
+
