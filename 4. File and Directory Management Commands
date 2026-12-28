@@ -1,0 +1,15 @@
+
+Command                    Description                    Example
+
+pwd                        Display current directory      pwd
+ls                         List files and directories     ls -la
+cd                         Change directory               cd /home
+mkdir                      Create directory               mkdir projects
+rmdir                      Remove empty directory         rmdir projects
+touch                      Create an empty file           touch script.sh
+cp                         Copy files                     cp file.txt backup.txt
+mv                         Move or rename files           mv old.txt new.txt
+rm                         Remove files                   rm file.txt
+cat                        Display file content           cat file.txt
+less                       Read file page by page         less file.txt
+find                       Search files and directories   find /home -name "*.sh"
