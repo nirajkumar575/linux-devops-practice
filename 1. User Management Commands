@@ -1,0 +1,14 @@
+Command                    Description                      Example
+
+useradd                    Create a new user                sudo useradd -m rahul
+adduser                    Create a user interactively      sudo adduser rahul
+usermod                    Modify an existing user          sudo usermod -s /bin/bash rahul
+userdel                    Delete a user                    sudo userdel rahul
+passwd                     Set or change password           sudo passwd rahul
+id                         Display user and group IDs       id rahul
+whoami                     Display current username         whoami
+who                        Show logged-in users             who
+groups                     Display user groups              groups rahul
+chage                      Manage password expiry           sudo chage -l rahul
+su                         Switch to another user           su - rahul
+sudo                       Execute command as administrator sudo apt update
