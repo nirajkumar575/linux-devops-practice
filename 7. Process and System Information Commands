@@ -1,0 +1,10 @@
+Command                    	Purpose                    	Example
+ps	                        Display running processes	  ps aux
+top	                        Monitor system processes	  top
+free	                      Display memory usage	      free -h
+df	                        Display disk space	        df -h
+du	                        Display directory size	    du -sh /home
+uname	                      Display system information	uname -a
+hostname	                  Display system hostname	    hostname
+uptime	                    Display system uptime	      uptime
+kill	                      Terminate a process	        kill PID
