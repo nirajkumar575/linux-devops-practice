@@ -1,0 +1,12 @@
+These commands are especially useful for Linux User Management automation.
+
+1. Create a group               ---->  sudo groupadd cloudteam
+2. Create a user                ---->  sudo useradd -m clouduser
+3. Set user password            ---->  sudo passwd clouduser
+4. Add user to group            ---->  sudo usermod -aG cloudteam clouduser
+5. Verify user information      ---->  id clouduser
+6. Create project directory     ---->  sudo mkdir -p /company/cloudteam
+7. Change directory ownership   ---->  sudo chown root:cloudteam /company/cloudteam
+8. Set directory permissions    ---->  sudo chmod 2770 /company/cloudteam
+9. Verify directory permissions ---->  ls -ld /company/cloudteam
+10. View group information      ---->  getent group cloudteam
