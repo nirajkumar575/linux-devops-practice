@@ -1,0 +1,16 @@
+Day                    Topic                            Practice
+
+Day 1                  User Management                  Create, modify and delete users
+Day 2                  Group Management                 Create groups and assign members      
+Day 3                  File Permissions                 chmod, chown and chgrp
+Day 4                  File Management                  Create, copy, move and delete files
+Day 5                  Bash Scripting
+
+
+
+                              Variables, conditions and loops
+
+Day 6                  Logging and Error Handling        Log files and trap
+Day 7                  Git and GitHub                    Commit and push project
+Day 8                  Project Implementation            Build a complete automation script
+
