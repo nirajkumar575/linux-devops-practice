@@ -1,0 +1,12 @@
+Command	                    Purpose	                    Example
+git init	                  Initialize repository	      git init
+git status	                Check file changes	        git status
+git add	                    Stage changes	              git add .
+git commit	                Save changes	              git commit -m "Update project"
+git log	                    View commit history	        git log --oneline
+git branch	                List branches	              git branch
+git switch	                Switch branch	              git switch main
+git push	                  Upload commits	            git push origin main
+git pull	                  Download and merge changes	git pull origin main
+git diff	                  View changes	              git diff
+git clone	                  Clone repository	          git clone REPOSITORY_URL
